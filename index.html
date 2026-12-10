@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abdi Asiis | Portfolio</title>
+<style>
+  :root { --bg:#f5f7fb; --ink:#14213d; --muted:#55607a; --accent:#1f6feb; --card:#fff; --line:#dde3ef; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0e1424; --ink:#eef2fb; --muted:#9aa6c2; --accent:#6aa3ff; --card:#172038; --line:#27324f; }
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font-family:Georgia,serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+  a { color:var(--accent); }
+  header.nav { position:sticky; top:0; z-index:5; display:flex; gap:18px; justify-content:center; flex-wrap:wrap; padding:12px 16px; background:var(--bg); border-bottom:1px solid var(--line); font-family:system-ui,sans-serif; font-size:15px; }
+  header.nav a { text-decoration:none; color:var(--ink); }
+  main { max-width:760px; margin:0 auto; padding:0 20px 60px; }
+  .hero { padding:48px 0 32px; text-align:center; }
+  .hero img { width:150px; height:150px; object-fit:cover; border-radius:50%; border:4px solid var(--accent); }
+  .hero h1 { font-size:clamp(2.2rem,8vw,3.4rem); margin:20px 0 6px; line-height:1.1; }
+  .hero p { margin:0 auto; max-width:480px; color:var(--muted); font-size:1.1rem; }
+  .btns { margin-top:22px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; font-family:system-ui,sans-serif; }
+  .btn { display:inline-block; padding:11px 22px; border-radius:8px; text-decoration:none; font-weight:600; font-size:15px; background:var(--accent); color:#fff; border:2px solid var(--accent); }
+  .btn.alt { background:transparent; color:var(--accent); }
+  section { padding:34px 0 8px; }
+  h2 { font-size:1.6rem; margin:0 0 14px; border-bottom:2px solid var(--line); padding-bottom:8px; }
+  .skills { display:flex; flex-wrap:wrap; gap:10px; padding:0; margin:0; list-style:none; font-family:system-ui,sans-serif; }
+  .skills li { background:var(--card); border:1px solid var(--line); padding:7px 14px; border-radius:999px; font-size:14px; }
+  .project { background:var(--card); border:1px solid var(--line); border-left:5px solid var(--accent); padding:16px 18px; margin-bottom:14px; border-radius:6px; }
+  .project h3 { margin:0 0 6px; font-size:1.15rem; }
+  .project p { margin:0; color:var(--muted); }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+  .gallery img { width:100%; height:240px; object-fit:cover; border-radius:8px; border:1px solid var(--line); }
+  .contact ul { list-style:none; padding:0; margin:0; font-family:system-ui,sans-serif; }
+  .contact li { padding:6px 0; }
+  footer { text-align:center; padding:24px; color:var(--muted); font-family:system-ui,sans-serif; font-size:14px; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a href="#about">Wax ku saabsan</a>
+  <a href="#skills">Xirfado</a>
+  <a href="#projects">Mashaariic</a>
+  <a href="#gallery">Sawirro</a>
+  <a href="#contact">Xiriir</a>
+</header>
+
+<main>
+  <div class="hero">
+    <img src="f6e264bf16f0cda96a184a67e0372b79.webp" alt="Sawirka Abdi Asiis">
+    <h1>Abdi Asiis</h1>
+    <p>Arday barta web development, Git iyo GitHub. Waxaan dhisaa websaydhyo fudud oo nadiif ah.</p>
+    <div class="btns">
+      <a class="btn" href="#projects">Eeg mashaariicda</a>
+      <a class="btn alt" href="#contact">La xiriir</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>Wax ku saabsan</h2>
+    <p>Magacaygu waa Abdi Asiis. Waxaan ahay arday xiisaynaya tignoolajiyada iyo barmaamijyada. Hadda waxaan baranayaa sida loo isticmaalo Git iyo GitHub, sida loo dhiso website portfolio ah, iyo sida loogu daabaco online adigoo isticmaalaya Vercel.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Xirfado</h2>
+    <ul class="skills">
+      <li>HTML</li><li>CSS</li><li>Git</li><li>GitHub</li><li>Vercel</li><li>Shaqada kooxda</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Mashaariic</h2>
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>Website shakhsi ah oo ku tusaya wax ku saabsan aniga, xirfadahayga iyo xiriirkayga. Waxaa lagu daabacay Vercel.</p>
+    </div>
+    <div class="project">
+      <h3>Repository-ga GitHub</h3>
+      <p>Mashruuca code-kiisa waxaa lagu keydiyay GitHub, isagoo isticmaalaya Git version control.</p>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Sawirro</h2>
+    <div class="gallery">
+      <img src="f6e264bf16f0cda96a184a67e0372b79.webp" alt="Sawir 1">
+      <img src="03fb1bb2a7e2d4405ec272bddd30ac04.webp" alt="Sawir 2">
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Xiriir</h2>
+    <ul>
+      <li>GitHub: <a href="https://github.com/ccasiisnaasir">github.com/ccasiisnaasir</a></li>
+      <li>Email: EMAIL-KAAGA@gmail.com</li>
+      <li>Taleefan: LAMBARKAAGA</li>
+    </ul>
+  </section>
+</main>
+
+<footer>&copy; 2026 Abdi Asiis</footer>
+
+</body>
+</html>
