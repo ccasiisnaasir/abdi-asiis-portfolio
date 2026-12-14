@@ -80,6 +80,35 @@ footer {
   color:var(--muted);
 }
 @media(max-width:600px) {
+  .contact-form {
+  margin-top:30px;
+  border:1px solid #31534d;
+  border-radius:28px;
+  padding:28px 24px;
+}
+.contact-form label {
+  display:block;font-weight:600;
+  font-size:18px;margin-bottom:12px;
+}
+.contact-form .field {margin-bottom:24px}
+.contact-form input,
+.contact-form textarea {
+  width:100%;background:#0d1513;
+  border:1px solid #31534d;border-radius:18px;
+  color:var(--text);font:inherit;
+  padding:14px 16px;outline:none;
+}
+.contact-form input {height:56px}
+.contact-form textarea {height:180px;resize:vertical}
+.contact-form input:focus,
+.contact-form textarea:focus {border-color:var(--accent)}
+.contact-form button {
+  width:100%;height:56px;background:#075b52;
+  color:#fff;border:1px solid var(--accent);
+  border-radius:28px;font:inherit;
+  font-weight:600;font-size:17px;cursor:pointer;
+}
+.contact-form button:hover {background:#0a7367}
  nav {justify-content:center}
  nav a {font-size:13px;margin:3px}
  .hero {justify-content:center;text-align:center}
@@ -198,13 +227,33 @@ useful digital experiences.</p>
 </section>
 
 <section id="contact">
-<h2>Contact <span>Me</span></h2>
+<h2>Let's work <span>together</span></h2>
 <div class="contact">
-<p>Have a project in mind? Feel free to contact me.</p>
+<p>Have a project in mind? Send me a message and I'll reply within two days.</p>
+<p><strong>Email</strong><br>baasheaniis14@gmail.com</p>
+<p><strong>Phone</strong><br>+252 63 8058751</p>
+<p><strong>Location</strong><br>Hargeisa, Somaliland</p>
 <p>GitHub: <a href="https://github.com/ccasiisnaasir">My GitHub Profile</a></p>
-<p>Email: ccasiisnaasir7@gmail.com</p>
-  <p> phone: 672224147</p>
-<p>Location: Hargeisa, Somaliland</p>
+
+<form class="contact-form" action="https://formsubmit.co/baasheaniis14@gmail.com" method="POST">
+<div class="field">
+<label for="name">Name</label>
+<input type="text" id="name" name="name" required>
+</div>
+<div class="field">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+</div>
+<div class="field">
+<label for="subject">Subject</label>
+<input type="text" id="subject" name="_subject" required>
+</div>
+<div class="field">
+<label for="message">Message</label>
+<textarea id="message" name="message" required></textarea>
+</div>
+<button type="submit">Send message</button>
+</form>
 </div>
 </section>
 </main>
